@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "373552770072",
+    "project_id": "kota-5f8b0",
+    "storage_bucket": "kota-5f8b0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:373552770072:android:14620b8b754727603de76d",
+        "android_client_info": {
+          "package_name": "com.example.kota_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJREftIpgmDtqGaNkqcI2ox4XDhdfCU4s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
